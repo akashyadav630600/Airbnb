@@ -6,7 +6,7 @@ A full-featured Airbnb clone built using the MERN stack (MongoDB, Express.js, Re
 
 - 🔐 User Authentication (JWT-based)
 - 🏠 Property Listings with image uploads
-- 📅 Booking System with date selection
+- 📅 Booking System with date selection 
 - 📍 Location Picker (Mapbox or Google Maps)
 - 🧾 Host and Guest Dashboards
 
